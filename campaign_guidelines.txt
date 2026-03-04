@@ -1,0 +1,37 @@
+## Campaign Guidelines for Customer Outreach
+
+### Tone & Style
+- Always maintain a professional, warm, and confident tone
+- Avoid overly salesy or pushy language
+- Personalize every message — reference the lead's specific achievements and milestones
+- Keep emails concise and focused (under 300 words)
+
+### Structure of Outreach Email
+1. Opening: Reference a recent milestone or achievement of the company
+2. Bridge: Connect their goals/challenges to our solutions
+3. Value Proposition: Clearly explain what we offer and how it helps them
+4. Call to Action: One clear, low-friction ask (e.g., a 15-min call)
+5. Closing: Friendly and professional sign-off
+
+### Key Messaging Pillars
+- We help companies scale faster with AI-powered tools
+- Our solutions are easy to integrate and deliver measurable ROI
+- We have proven success in the lead's industry
+
+### Do's
+- Use the decision-maker's first name
+- Mention the company's recent product launches, funding, or news
+- Show genuine understanding of their business
+- Keep subject lines short and curiosity-driven (under 8 words)
+
+### Don'ts
+- Don't make unverified claims
+- Don't use generic templates that feel copy-pasted
+- Don't send more than 3 follow-ups without a response
+- Don't attach files in the first outreach email
+
+### Follow-up Cadence
+- Day 1: Initial outreach email
+- Day 4: First follow-up (add value, share a relevant resource)
+- Day 8: Second follow-up (gentle nudge)
+- Day 14: Final follow-up (breakup email)
